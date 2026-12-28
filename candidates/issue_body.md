@@ -14,29 +14,29 @@
 - **VAR** = generic variable. If you are unsure, this is the safe choice.
 
 ---
-### TIC 30186108 - best guess: pulsating or spinning variable star
-![TIC 30186108](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_30186108.png)
-[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_30186108.png)
-![sky photo of TIC 30186108](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_30186108.png)
+### TIC 256171214 - best guess: pulsating or spinning variable star
+![TIC 256171214](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_256171214.png)
+[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_256171214.png)
+![sky photo of TIC 256171214](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_256171214.png)
 _Real sky photo (DSS2, 3 arcminutes wide, north up). The circles are 1 and 2 TESS pixels. TESS adds up ALL the light inside them, so if other bright stars sit inside, the signal could come from one of those instead._
 _Live VSX check could not run just now - rely on the Spot check in the form._
 **Fill the form from top to bottom. Each grey box is ONE field: tap it, copy, paste.**
 
 **Primary name**
 ```
-TIC 30186108
+TIC 256171214
 ```
 **Discoverer** (your own name, the way you want to be credited)
 
 **Position - RA** (hours minutes seconds)
 ```
-04 54 40.79
+13 18 17.04
 ```
 **Position - Dec** (degrees arcmin arcsec)
 ```
--68 11 08.6
+-54 06 07.2
 ```
-_If the form wants plain degrees instead: RA 73.66994, Dec -68.18573_
+_If the form wants plain degrees instead: RA 199.57099, Dec -54.10199_
 
 **Variability type** (pick it in the dropdown)
 ```
@@ -44,7 +44,7 @@ VAR
 ```
 **Period (days)**
 ```
-1.65124
+0.74836
 ```
 **Passband** (if TESS is not in the list, leave blank)
 ```
@@ -54,7 +54,7 @@ TESS
 
 **Remarks**
 ```
-Found in NASA TESS 2-minute photometry (TIC 30186108) with an automated period search. Amplitude about 0.035 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
+Found in NASA TESS 2-minute photometry (TIC 256171214) with an automated period search. Amplitude about 0.029 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
 ```
 **Reference / data source**
 ```
@@ -64,32 +64,32 @@ NASA TESS 2-minute light curves (SPOC, MAST). Position from the TESS Input Catal
 
 **Tip:** tick **Draft only** the first time. You can save, look it over, and only then submit for real.
 
-[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=73.6699425937883+-68.1857258146756&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=30186108)
+[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=199.570992610354+-54.1019939291165&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=256171214)
 
 ---
-### TIC 334754418 - best guess: eclipsing binary (two stars passing in front of each other)
-![TIC 334754418](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_334754418.png)
-[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_334754418.png)
-![sky photo of TIC 334754418](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_334754418.png)
+### TIC 743545387 - best guess: eclipsing binary (two stars passing in front of each other)
+![TIC 743545387](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_743545387.png)
+[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_743545387.png)
+![sky photo of TIC 743545387](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_743545387.png)
 _Real sky photo (DSS2, 3 arcminutes wide, north up). The circles are 1 and 2 TESS pixels. TESS adds up ALL the light inside them, so if other bright stars sit inside, the signal could come from one of those instead._
 _Live VSX check could not run just now - rely on the Spot check in the form._
 **Fill the form from top to bottom. Each grey box is ONE field: tap it, copy, paste.**
 
 **Primary name**
 ```
-TIC 334754418
+TIC 743545387
 ```
 **Discoverer** (your own name, the way you want to be credited)
 
 **Position - RA** (hours minutes seconds)
 ```
-16 26 01.75
+07 10 16.31
 ```
 **Position - Dec** (degrees arcmin arcsec)
 ```
-+60 51 24.5
++71 46 45.9
 ```
-_If the form wants plain degrees instead: RA 246.50727, Dec +60.85680_
+_If the form wants plain degrees instead: RA 107.56794, Dec +71.77941_
 
 **Variability type** (pick it in the dropdown)
 ```
@@ -97,7 +97,7 @@ EW
 ```
 **Period (days)**
 ```
-0.76449
+0.86315
 ```
 **Passband** (if TESS is not in the list, leave blank)
 ```
@@ -107,7 +107,7 @@ TESS
 
 **Remarks**
 ```
-Found in NASA TESS 2-minute photometry (TIC 334754418) with an automated period search. Amplitude about 0.024 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
+Found in NASA TESS 2-minute photometry (TIC 743545387) with an automated period search. Amplitude about 1.687 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
 ```
 **Reference / data source**
 ```
@@ -117,139 +117,32 @@ NASA TESS 2-minute light curves (SPOC, MAST). Position from the TESS Input Catal
 
 **Tip:** tick **Draft only** the first time. You can save, look it over, and only then submit for real.
 
-[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=246.507271405094+60.8568012696386&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=334754418)
+[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=107.567943738937+71.7794075924622&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=743545387)
 
 ---
-### TIC 190990336 - best guess: repeating dip (could be a planet or a binary)
-![TIC 190990336](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_190990336.png)
-[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_190990336.png)
-![sky photo of TIC 190990336](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_190990336.png)
+### TIC 446046778 - best guess: eclipsing binary (two stars passing in front of each other)
+![TIC 446046778](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_446046778.png)
+[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_446046778.png)
+![sky photo of TIC 446046778](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_446046778.png)
 _Real sky photo (DSS2, 3 arcminutes wide, north up). The circles are 1 and 2 TESS pixels. TESS adds up ALL the light inside them, so if other bright stars sit inside, the signal could come from one of those instead._
 _Live VSX check could not run just now - rely on the Spot check in the form._
 **Fill the form from top to bottom. Each grey box is ONE field: tap it, copy, paste.**
 
 **Primary name**
 ```
-TIC 190990336
+TIC 446046778
 ```
 **Discoverer** (your own name, the way you want to be credited)
 
 **Position - RA** (hours minutes seconds)
 ```
-08 57 29.54
+09 49 32.02
 ```
 **Position - Dec** (degrees arcmin arcsec)
 ```
--39 46 42.3
+-50 41 02.5
 ```
-_If the form wants plain degrees instead: RA 134.37309, Dec -39.77842_
-
-**Variability type** (pick it in the dropdown)
-```
-VAR
-```
-**Period (days)**
-```
-5.54741
-```
-**Passband** (if TESS is not in the list, leave blank)
-```
-TESS
-```
-**Epoch, Max magnitude, Min magnitude:** leave blank if you have no value for them (the pipeline does not measure them).
-
-**Remarks**
-```
-Found in NASA TESS 2-minute photometry (TIC 190990336) with an automated period search. Amplitude about 0.014 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
-```
-**Reference / data source**
-```
-NASA TESS 2-minute light curves (SPOC, MAST). Position from the TESS Input Catalog (TIC, Gaia-based), J2000.
-```
-**Light curve / phase plot upload:** attach the picture above (open it full size, then save it).
-
-**Tip:** tick **Draft only** the first time. You can save, look it over, and only then submit for real.
-
-[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=134.373092891527+-39.7784237689224&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=190990336)
-_This one looks like a planet-style dip. The TESS page link is the better place to report it._
-
----
-### TIC 129269428 - best guess: pulsating or spinning variable star
-![TIC 129269428](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_129269428.png)
-[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_129269428.png)
-![sky photo of TIC 129269428](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_129269428.png)
-_Real sky photo (DSS2, 3 arcminutes wide, north up). The circles are 1 and 2 TESS pixels. TESS adds up ALL the light inside them, so if other bright stars sit inside, the signal could come from one of those instead._
-_Live VSX check could not run just now - rely on the Spot check in the form._
-**Fill the form from top to bottom. Each grey box is ONE field: tap it, copy, paste.**
-
-**Primary name**
-```
-TIC 129269428
-```
-**Discoverer** (your own name, the way you want to be credited)
-
-**Position - RA** (hours minutes seconds)
-```
-07 55 10.52
-```
-**Position - Dec** (degrees arcmin arcsec)
-```
--29 01 00.9
-```
-_If the form wants plain degrees instead: RA 118.79385, Dec -29.01692_
-
-**Variability type** (pick it in the dropdown)
-```
-VAR
-```
-**Period (days)**
-```
-0.29052
-```
-**Passband** (if TESS is not in the list, leave blank)
-```
-TESS
-```
-**Epoch, Max magnitude, Min magnitude:** leave blank if you have no value for them (the pipeline does not measure them).
-
-**Remarks**
-```
-Found in NASA TESS 2-minute photometry (TIC 129269428) with an automated period search. Amplitude about 0.012 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
-```
-**Reference / data source**
-```
-NASA TESS 2-minute light curves (SPOC, MAST). Position from the TESS Input Catalog (TIC, Gaia-based), J2000.
-```
-**Light curve / phase plot upload:** attach the picture above (open it full size, then save it).
-
-**Tip:** tick **Draft only** the first time. You can save, look it over, and only then submit for real.
-
-[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=118.793849250175+-29.0169226708876&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=129269428)
-
----
-### TIC 229507855 - best guess: eclipsing binary (two stars passing in front of each other)
-![TIC 229507855](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_229507855.png)
-[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_229507855.png)
-![sky photo of TIC 229507855](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_229507855.png)
-_Real sky photo (DSS2, 3 arcminutes wide, north up). The circles are 1 and 2 TESS pixels. TESS adds up ALL the light inside them, so if other bright stars sit inside, the signal could come from one of those instead._
-_Live VSX check could not run just now - rely on the Spot check in the form._
-**Fill the form from top to bottom. Each grey box is ONE field: tap it, copy, paste.**
-
-**Primary name**
-```
-TIC 229507855
-```
-**Discoverer** (your own name, the way you want to be credited)
-
-**Position - RA** (hours minutes seconds)
-```
-19 48 09.91
-```
-**Position - Dec** (degrees arcmin arcsec)
-```
-+63 15 34.5
-```
-_If the form wants plain degrees instead: RA 297.04129, Dec +63.25959_
+_If the form wants plain degrees instead: RA 147.38344, Dec -50.68403_
 
 **Variability type** (pick it in the dropdown)
 ```
@@ -257,7 +150,7 @@ EA
 ```
 **Period (days)**
 ```
-5.90065
+6.97688
 ```
 **Passband** (if TESS is not in the list, leave blank)
 ```
@@ -267,7 +160,7 @@ TESS
 
 **Remarks**
 ```
-Found in NASA TESS 2-minute photometry (TIC 229507855) with an automated period search. Amplitude about 0.106 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
+Found in NASA TESS 2-minute photometry (TIC 446046778) with an automated period search. Amplitude about 0.002 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
 ```
 **Reference / data source**
 ```
@@ -277,4 +170,110 @@ NASA TESS 2-minute light curves (SPOC, MAST). Position from the TESS Input Catal
 
 **Tip:** tick **Draft only** the first time. You can save, look it over, and only then submit for real.
 
-[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=297.04128698646+63.2595917674953&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=229507855)
+[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=147.383435611574+-50.6840336582249&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=446046778)
+
+---
+### TIC 199688293 - best guess: pulsating or spinning variable star
+![TIC 199688293](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_199688293.png)
+[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_199688293.png)
+![sky photo of TIC 199688293](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_199688293.png)
+_Real sky photo (DSS2, 3 arcminutes wide, north up). The circles are 1 and 2 TESS pixels. TESS adds up ALL the light inside them, so if other bright stars sit inside, the signal could come from one of those instead._
+_Live VSX check could not run just now - rely on the Spot check in the form._
+**Fill the form from top to bottom. Each grey box is ONE field: tap it, copy, paste.**
+
+**Primary name**
+```
+TIC 199688293
+```
+**Discoverer** (your own name, the way you want to be credited)
+
+**Position - RA** (hours minutes seconds)
+```
+16 52 37.42
+```
+**Position - Dec** (degrees arcmin arcsec)
+```
++57 15 30.8
+```
+_If the form wants plain degrees instead: RA 253.15593, Dec +57.25854_
+
+**Variability type** (pick it in the dropdown)
+```
+VAR
+```
+**Period (days)**
+```
+0.80969
+```
+**Passband** (if TESS is not in the list, leave blank)
+```
+TESS
+```
+**Epoch, Max magnitude, Min magnitude:** leave blank if you have no value for them (the pipeline does not measure them).
+
+**Remarks**
+```
+Found in NASA TESS 2-minute photometry (TIC 199688293) with an automated period search. Amplitude about 0.010 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
+```
+**Reference / data source**
+```
+NASA TESS 2-minute light curves (SPOC, MAST). Position from the TESS Input Catalog (TIC, Gaia-based), J2000.
+```
+**Light curve / phase plot upload:** attach the picture above (open it full size, then save it).
+
+**Tip:** tick **Draft only** the first time. You can save, look it over, and only then submit for real.
+
+[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=253.155933387724+57.2585436747509&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=199688293)
+
+---
+### TIC 159864610 - best guess: pulsating or spinning variable star
+![TIC 159864610](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_159864610.png)
+[Open the picture full size](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/plots/TIC_159864610.png)
+![sky photo of TIC 159864610](https://raw.githubusercontent.com/Voider03/star-discovery/main/candidates/sky/TIC_159864610.png)
+_Real sky photo (DSS2, 3 arcminutes wide, north up). The circles are 1 and 2 TESS pixels. TESS adds up ALL the light inside them, so if other bright stars sit inside, the signal could come from one of those instead._
+_Live VSX check could not run just now - rely on the Spot check in the form._
+**Fill the form from top to bottom. Each grey box is ONE field: tap it, copy, paste.**
+
+**Primary name**
+```
+TIC 159864610
+```
+**Discoverer** (your own name, the way you want to be credited)
+
+**Position - RA** (hours minutes seconds)
+```
+14 45 34.90
+```
+**Position - Dec** (degrees arcmin arcsec)
+```
+-40 00 41.6
+```
+_If the form wants plain degrees instead: RA 221.39541, Dec -40.01154_
+
+**Variability type** (pick it in the dropdown)
+```
+VAR
+```
+**Period (days)**
+```
+0.16319
+```
+**Passband** (if TESS is not in the list, leave blank)
+```
+TESS
+```
+**Epoch, Max magnitude, Min magnitude:** leave blank if you have no value for them (the pipeline does not measure them).
+
+**Remarks**
+```
+Found in NASA TESS 2-minute photometry (TIC 159864610) with an automated period search. Amplitude about 0.003 mag in the TESS band (red-sensitive, so it differs from V-band). The period was found automatically and may be half the true period if this is a two-star system.
+```
+**Reference / data source**
+```
+NASA TESS 2-minute light curves (SPOC, MAST). Position from the TESS Input Catalog (TIC, Gaia-based), J2000.
+```
+**Light curve / phase plot upload:** attach the picture above (open it full size, then save it).
+
+**Tip:** tick **Draft only** the first time. You can save, look it over, and only then submit for real.
+
+[Open AAVSO VSX](https://vsx.aavso.org) | [VSX coordinate search](https://www.aavso.org/vsx/index.php?view=search.top) | [Double-check in SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-coord?Coord=221.39540545942+-40.0115423416882&CooFrame=FK5&CooEpoch=2000&Radius=2&Radius.unit=arcmin&submit=submit+query) | [TESS page](https://exofop.ipac.caltech.edu/tess/target.php?id=159864610)
