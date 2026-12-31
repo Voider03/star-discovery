@@ -1,12 +1,12 @@
 # Pipeline status
 
-_Updated 2026-12-31 06:06 UTC_
+_Updated 2026-12-31 11:29 UTC_
 
 **Why you may not have an email:** An email went out recently. The next one is allowed after 2027-01-04.
 
-- Stars scanned so far: **449062** (scored: 97221)
-- Last scan results saved: 2026-12-31 06:05
-- Flagged by the AI / wave search: 46551
+- Stars scanned so far: **450520** (scored: 97950)
+- Last scan results saved: 2026-12-31 11:29
+- Flagged by the AI / wave search: 46762
 - Not in any catalog checked: 15053
 - Also look clean (your leads): **908**
 - Strong and not yet emailed: **452**
